@@ -12,7 +12,7 @@ Home Assistant configuration and dashboards. Runs via Docker Compose.
 - `configuration.yaml`, `automations.yaml`, `scripts.yaml`, `scenes.yaml`
 - `config/dashboards/` – Lovelace YAML dashboards
 - `config/themes/` – Themes
-- `config/custom_components/` – HACS and custom integrations (HACS, Salus iT600 Cloud, etc.)
+- `config/custom_components/` – HACS and custom integrations (HACS, Salus iT600 Cloud, etc.). The HACS frontend `.map` and `.gz` files are not tracked and come back when HACS updates itself.
 - `config/blueprints/` – Automation/script blueprints
 - Docs: `config/*.md`
 
