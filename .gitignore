@@ -36,6 +36,8 @@ config/custom_components/**/*.pyc
 # HACS / frontend downloads (reinstall via HACS)
 # -----------------------------------------------------------------------------
 config/www/
+config/custom_components/hacs/hacs_frontend/**/*.map
+config/custom_components/hacs/hacs_frontend/**/*.gz
 
 # -----------------------------------------------------------------------------
 # OS and editor
